@@ -1,0 +1,169 @@
+- !<AssetImportMetadata/96774fa3-3823-4cdf-a78e-406bf7f74076>
+  ImportedAssetIds:
+    .hidden/Voxel_blue: !<reference> ffc3e283-42b3-4d27-8268-0c12ccbbe4b3
+    26ba073d67b9d0dd: !<reference> 9e8f247f-80c3-4304-8a73-17daa8507fb0
+    657c264db4d38ac9: !<reference> e52734f7-ed96-4610-aec3-0085647ee5b2
+    66a26efa76582c1c: !<reference> 714569ed-e91b-45c7-8534-6e8f80217136
+    84ed3fc1c7bf32be: !<reference> 274307c5-1711-4a0f-b196-d2e5c2093a13
+    88ab437fd121cc69: !<reference> 523c1b9f-8f93-4cb8-9bee-f6ef80d3dc8e
+    Materials/Voxel_blue: !<reference> 8c222980-aa67-4d9a-8d32-fa8f98745bd2
+    Materials/Voxel_blue|Voxel_blue|GraphPassInfo: !<reference> a7f1b939-4c16-4c41-b86c-2db5565324cd
+    Materials/Voxel_neon_blue: !<reference> 1a8ccc14-9cf3-476d-a078-ee9fe0a5835b
+    Materials/Voxel_neon_blue|Voxel_neon_blue|GraphPassInfo: !<reference> 50bd7a3e-26b5-44b6-96a9-88a0b6673b0e
+    Meshes/BassPad: !<reference> fc054255-4b9b-448c-9592-d4ef5b457237
+    Meshes/BassPad1: !<reference> 44d3ddd6-65c3-42c7-8cf7-5d3c8f9a4adb
+    Scene: !<reference> aebdeb09-00b4-46a9-af16-12eb6bdf15fd
+    aa1d382cba3f7fdd: !<reference> 02263d9a-dc45-4aca-8e0e-babcf3199ead
+    c3f4a8f0606cd2dd: !<reference> 10c1e8a3-b045-471e-9ada-413ea2668339
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> aebdeb09-00b4-46a9-af16-12eb6bdf15fd
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 3c950300-4c7a-4cf2-8cf2-38bc80c66bde
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/02263d9a-dc45-4aca-71f1-45430ce66152>
+  PrefabRemaps:
+    []
+  Name: BassPad
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 714569ed-e91b-45c7-7acb-91707fde8ec9
+    - !<own> 274307c5-1711-4a0f-4e69-2d1a3df6c5ec
+- !<SceneObject/10c1e8a3-b045-471e-6525-bec15d997cc6>
+  PrefabRemaps:
+    []
+  Name: Root_Assembly
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 02263d9a-dc45-4aca-71f1-45430ce66152
+  Components:
+    []
+- !<RenderMeshVisual/274307c5-1711-4a0f-4e69-2d1a3df6c5ec>
+  PrefabRemaps:
+    []
+  Name: BassPad
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 1a8ccc14-9cf3-476d-a078-ee9fe0a5835b
+  Mesh: !<reference> 44d3ddd6-65c3-42c7-8cf7-5d3c8f9a4adb
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<ObjectPrefabAssetData/3c950300-4c7a-4cf2-8cf2-38bc80c66bde>
+  Prototype: !<ObjectOwner/12abbb14-82e3-45f5-85f2-4a69cfef0961>
+    PackagePath: ""
+    objects:
+      - !<own> 9e8f247f-80c3-4304-758c-e82557af804f
+- !<SceneObject/523c1b9f-8f93-4cb8-6411-09107f2c2371>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e52734f7-ed96-4610-513c-ff7a9b811a4d
+  Components:
+    []
+- !<RenderMeshVisual/714569ed-e91b-45c7-7acb-91707fde8ec9>
+  PrefabRemaps:
+    []
+  Name: BassPad
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8c222980-aa67-4d9a-8d32-fa8f98745bd2
+  Mesh: !<reference> fc054255-4b9b-448c-9592-d4ef5b457237
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/9e8f247f-80c3-4304-758c-e82557af804f>
+  PrefabRemaps:
+    []
+  Name: BassPad
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 523c1b9f-8f93-4cb8-6411-09107f2c2371
+  Components:
+    []
+- !<SceneObject/e52734f7-ed96-4610-513c-ff7a9b811a4d>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 10c1e8a3-b045-471e-6525-bec15d997cc6
+  Components:
+    []

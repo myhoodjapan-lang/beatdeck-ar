@@ -1,0 +1,58 @@
+- !<AssetImportMetadata/c52037c8-90db-430b-bf4c-e656028f238b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 72512ca0-ade3-45cf-bd44-bd25b919c8c5
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 72512ca0-ade3-45cf-bd44-bd25b919c8c5
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 6847f5ef-1fa1-4aef-b861-3983560246ea
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/6847f5ef-1fa1-4aef-b861-3983560246ea>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 3b5dd795-b60a-4944-9943-b249d81f5874
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    cuePrompts: false
+    startPanelVisible: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - cuePrompts: !<string[]>
+        - Chasing sunrise over the skyline — paint the city waking up in your bars.
+        - "Flip the beat like a coin toss. Call it, land it, own it."
+        - City lights past midnight — your voice is the only soundtrack that matters right now.
+        - "Grinding daily like the block never sleeps. What's your hustle anthem?"
+        - "Rooftop view, the whole block buzzing below — turn the skyline into sixteen bars."
+        - Subway rumble under your feet. Turn the noise into a hook.
+        - "Corner store neon, 2am thoughts — spit what's really on your mind."
+        - "Concrete runway, sneakers squeak the rhythm. Walk it like you wrote it."
+      startPanelVisible: true
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - "// @input string[] cuePrompts = {\"Chasing sunrise over the skyline — paint the city waking up in your bars.\",\"Flip the beat like a coin toss. Call it, land it, own it.\",\"City lights past midnight — your voice is the only soundtrack that matters right now.\",\"Grinding daily like the block never sleeps. What's your hustle anthem?\",\"Rooftop view, the whole block buzzing below — turn the skyline into sixteen bars.\",\"Subway rumble under your feet. Turn the noise into a hook.\",\"Corner store neon, 2am thoughts — spit what's really on your mind.\",\"Concrete runway, sneakers squeak the rhythm. Walk it like you wrote it.\"}"
+    - // @input bool startPanelVisible = true

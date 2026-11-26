@@ -1,0 +1,72 @@
+- !<AssetImportMetadata/b3c58f3f-3042-497c-811f-46ab088d352b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 6b6417c6-264a-4125-9e7f-2bab28d25ee0
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 6b6417c6-264a-4125-9e7f-2bab28d25ee0
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 4158efc7-8799-472e-a0f1-a97b0c63f80a
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/4158efc7-8799-472e-a0f1-a97b0c63f80a>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: dc9c51a4-ba67-4254-af9e-4741e07a7de2
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audioMixer: false
+    beatDeckUI: false
+    debugColliders: false
+    deckAnchor: false
+    freestyleController: false
+    freestyleUI: false
+    loopController: false
+    padControllers: false
+    visualizerRow: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - debugColliders: false
+      deckAnchor: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      visualizerRow: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      beatDeckUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      freestyleUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      padControllers: !<MappingBased.AssignableType_3[]>
+        []
+      loopController: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      audioMixer: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      freestyleController: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input bool debugColliders
+    - // @input SceneObject deckAnchor
+    - // @input SceneObject visualizerRow
+    - // @input AssignableType_1 beatDeckUI
+    - // @input AssignableType_2 freestyleUI
+    - "// @input AssignableType_3[] padControllers"
+    - // @input AssignableType_4 loopController
+    - // @input AssignableType_5 audioMixer
+    - // @input AssignableType_6 freestyleController

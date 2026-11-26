@@ -1,0 +1,56 @@
+- !<AssetImportMetadata/effc656b-a56e-4810-a923-9f0a3a0ef8d2>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 48aad9a9-827c-445f-abca-f9c12006964a
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 48aad9a9-827c-445f-abca-f9c12006964a
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> a1d5aa8c-0f95-4bed-a24d-c48345ecad5b
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/a1d5aa8c-0f95-4bed-a24d-c48345ecad5b>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: d6905d8b-9fdd-4e16-a543-1b93142e98c4
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    freestylePanelTextRoot: false
+    hidePanelButtonRoot: false
+    nextCueButtonRoot: false
+    panelRoot: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - panelRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      freestylePanelTextRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      nextCueButtonRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      hidePanelButtonRoot: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input SceneObject panelRoot
+    - // @input SceneObject freestylePanelTextRoot
+    - // @input SceneObject nextCueButtonRoot
+    - // @input SceneObject hidePanelButtonRoot

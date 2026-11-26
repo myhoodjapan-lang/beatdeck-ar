@@ -1,0 +1,169 @@
+- !<AssetImportMetadata/29a5762b-face-47e0-bcbc-8cdf5919e312>
+  ImportedAssetIds:
+    .hidden/Voxel_magenta: !<reference> 1701039f-4182-47cc-95b5-ad6eae956045
+    21cae7d729b099da: !<reference> 992017f6-3483-48a4-8048-a8ea9c3cbee0
+    26ba073d67b9d0dd: !<reference> 2bd1bc5f-79a7-416b-b7e6-628e080b442c
+    657c264db4d38ac9: !<reference> 8f65c30e-02b5-44d9-a1bb-6c9b25c20889
+    88ab437fd121cc69: !<reference> 0c3ebf0b-1df0-43b3-92d2-db1b816591e4
+    Materials/Voxel_magenta: !<reference> 0524fd66-4ab8-4d7b-bc03-5f66eb6c043e
+    Materials/Voxel_magenta|Voxel_magenta|GraphPassInfo: !<reference> 127863e3-45eb-4095-a7e8-07340ed0ea9f
+    Materials/Voxel_neon_blue: !<reference> e9130ad5-079f-4b65-8993-ad474cd58f78
+    Materials/Voxel_neon_blue|Voxel_neon_blue|GraphPassInfo: !<reference> f8028b0c-2bb5-4e5d-b6f0-5006b46eea41
+    Meshes/FXPad: !<reference> 76d4b058-cbf6-4520-a63d-c66976eb17e4
+    Meshes/FXPad1: !<reference> 713111ec-a311-4611-bf4a-272701a3d041
+    Scene: !<reference> ca0234eb-2c0c-4112-bb2c-94164c3a2299
+    b5a7b40ad2eb3f51: !<reference> 37609648-d73e-42c0-a128-01e10165855a
+    c3f4a8f0606cd2dd: !<reference> c2870ef6-56d9-47a7-b743-a43ecf478b33
+    d37bec75eb75d640: !<reference> caad09b6-09f4-4216-93a6-2893f23de566
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> ca0234eb-2c0c-4112-bb2c-94164c3a2299
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 3345692e-76d5-4e63-97f5-87119cadb594
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/0c3ebf0b-1df0-43b3-6d2d-24e47e9a6e1b>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8f65c30e-02b5-44d9-5e44-9364da3df776
+  Components:
+    []
+- !<SceneObject/2bd1bc5f-79a7-416b-4819-9d71f7f4bbd3>
+  PrefabRemaps:
+    []
+  Name: FXPad
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0c3ebf0b-1df0-43b3-6d2d-24e47e9a6e1b
+  Components:
+    []
+- !<ObjectPrefabAssetData/3345692e-76d5-4e63-97f5-87119cadb594>
+  Prototype: !<ObjectOwner/c6cae4fa-c41c-47a2-8518-fb9275e64c6a>
+    PackagePath: ""
+    objects:
+      - !<own> 2bd1bc5f-79a7-416b-4819-9d71f7f4bbd3
+- !<SceneObject/37609648-d73e-42c0-5ed7-fe1efe9a7aa5>
+  PrefabRemaps:
+    []
+  Name: FXPad
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 992017f6-3483-48a4-7fb7-571563c3411f
+    - !<own> caad09b6-09f4-4216-6c59-d76c0dc21a99
+- !<SceneObject/8f65c30e-02b5-44d9-5e44-9364da3df776>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> c2870ef6-56d9-47a7-48bc-5bc130b874cc
+  Components:
+    []
+- !<RenderMeshVisual/992017f6-3483-48a4-7fb7-571563c3411f>
+  PrefabRemaps:
+    []
+  Name: FXPad
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0524fd66-4ab8-4d7b-bc03-5f66eb6c043e
+  Mesh: !<reference> 76d4b058-cbf6-4520-a63d-c66976eb17e4
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/c2870ef6-56d9-47a7-48bc-5bc130b874cc>
+  PrefabRemaps:
+    []
+  Name: Root_Assembly
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 37609648-d73e-42c0-5ed7-fe1efe9a7aa5
+  Components:
+    []
+- !<RenderMeshVisual/caad09b6-09f4-4216-6c59-d76c0dc21a99>
+  PrefabRemaps:
+    []
+  Name: FXPad
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> e9130ad5-079f-4b65-8993-ad474cd58f78
+  Mesh: !<reference> 713111ec-a311-4611-bf4a-272701a3d041
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

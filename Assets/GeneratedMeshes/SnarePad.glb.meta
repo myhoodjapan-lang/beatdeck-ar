@@ -1,0 +1,169 @@
+- !<AssetImportMetadata/9f1f10c0-51f4-4c78-a10a-29cca88c0bea>
+  ImportedAssetIds:
+    .hidden/Voxel_neon_blue: !<reference> 47add91b-be8a-4f39-bd0a-e6f4a77341a0
+    13fb2fe11cb2d8e1: !<reference> 0edfdf23-cd8b-438c-948b-40e54fefbe4f
+    26ba073d67b9d0dd: !<reference> 491207ec-4acc-4acc-90cb-98890c66cc53
+    33d1f611b2f22715: !<reference> bc34a3e2-9a7d-47dd-b6dc-cdff6f6ad5d2
+    6417e30506409d58: !<reference> 82abdb4c-3121-4d5b-9c8e-19547149c4e6
+    657c264db4d38ac9: !<reference> cde393cd-bd09-42ab-a283-8f903b245e8f
+    88ab437fd121cc69: !<reference> 76eae08c-2b43-454b-b145-97717c095b27
+    Materials/Voxel_neon_blue: !<reference> dfb6b7d0-04d7-4b23-8372-e5f5ba64241b
+    Materials/Voxel_neon_blue|Voxel_neon_blue|GraphPassInfo: !<reference> 8700d52c-823d-4961-8eda-fe78fea4b715
+    Materials/Voxel_orange: !<reference> 8303d030-f11d-4b80-ac01-3b5cbf9c3c59
+    Materials/Voxel_orange|Voxel_orange|GraphPassInfo: !<reference> 990071fa-407f-4187-ac14-c9b7fa2d3dda
+    Meshes/SnarePad: !<reference> bb6b1789-49cd-45e9-b368-7784a5df3bec
+    Meshes/SnarePad1: !<reference> d024953c-e345-4458-a835-a4fb4e9e2af1
+    Scene: !<reference> f7b29edf-fe46-45a4-9b5a-43247b1f5e7a
+    c3f4a8f0606cd2dd: !<reference> fccb718e-2b7f-47a1-ac3c-5a56c36498b3
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> f7b29edf-fe46-45a4-9b5a-43247b1f5e7a
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> deed0462-c96d-4048-a57c-6209bbf9738a
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<RenderMeshVisual/0edfdf23-cd8b-438c-6b74-bf1ab01041b0>
+  PrefabRemaps:
+    []
+  Name: SnarePad
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> dfb6b7d0-04d7-4b23-8372-e5f5ba64241b
+  Mesh: !<reference> d024953c-e345-4458-a835-a4fb4e9e2af1
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/491207ec-4acc-4acc-6f34-6776f39933ac>
+  PrefabRemaps:
+    []
+  Name: SnarePad
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 76eae08c-2b43-454b-4eba-688e83f6a4d8
+  Components:
+    []
+- !<SceneObject/76eae08c-2b43-454b-4eba-688e83f6a4d8>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> cde393cd-bd09-42ab-5d7c-706fc4dba170
+  Components:
+    []
+- !<SceneObject/82abdb4c-3121-4d5b-6371-e6ab8eb63b19>
+  PrefabRemaps:
+    []
+  Name: SnarePad
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> bc34a3e2-9a7d-47dd-4923-320090952a2d
+    - !<own> 0edfdf23-cd8b-438c-6b74-bf1ab01041b0
+- !<RenderMeshVisual/bc34a3e2-9a7d-47dd-4923-320090952a2d>
+  PrefabRemaps:
+    []
+  Name: SnarePad
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 8303d030-f11d-4b80-ac01-3b5cbf9c3c59
+  Mesh: !<reference> bb6b1789-49cd-45e9-b368-7784a5df3bec
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/cde393cd-bd09-42ab-5d7c-706fc4dba170>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> fccb718e-2b7f-47a1-53c3-a5a93c9b674c
+  Components:
+    []
+- !<ObjectPrefabAssetData/deed0462-c96d-4048-a57c-6209bbf9738a>
+  Prototype: !<ObjectOwner/b4554f98-b6a6-4214-9a45-b7104399d4df>
+    PackagePath: ""
+    objects:
+      - !<own> 491207ec-4acc-4acc-6f34-6776f39933ac
+- !<SceneObject/fccb718e-2b7f-47a1-53c3-a5a93c9b674c>
+  PrefabRemaps:
+    []
+  Name: Root_Assembly
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 82abdb4c-3121-4d5b-6371-e6ab8eb63b19
+  Components:
+    []

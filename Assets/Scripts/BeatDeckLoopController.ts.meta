@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/e4a37a4a-52b7-4656-aba7-317f0dd11b7d>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 74edf2a5-aad1-4872-adf5-0445e862bfd5
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 74edf2a5-aad1-4872-adf5-0445e862bfd5
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> bfc77f41-ed26-4db6-a26a-dc492413dc67
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/bfc77f41-ed26-4db6-a26a-dc492413dc67>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: c8848e73-5c4b-46bf-944f-8328afc95678
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audioMixer: false
+    bpmMax: false
+    bpmMin: false
+    defaultBpm: false
+    visualizerController: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - audioMixer: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      visualizerController: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      bpmMin: !<float> 60.000000
+      bpmMax: !<float> 140.000000
+      defaultBpm: !<float> 90.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 audioMixer
+    - // @input AssignableType_2 visualizerController
+    - // @input float bpmMin = 60
+    - // @input float bpmMax = 140
+    - // @input float defaultBpm = 90

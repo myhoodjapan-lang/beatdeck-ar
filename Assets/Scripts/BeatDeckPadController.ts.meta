@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/7c3ba759-9a98-4cdd-9572-7af48f3e9c8f>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> d8f33544-6926-4054-89c7-2be02708b51d
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> d8f33544-6926-4054-89c7-2be02708b51d
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 0725c6e6-e43d-40c1-8225-5a93914c9bcf
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/0725c6e6-e43d-40c1-8225-5a93914c9bcf>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: fa5d2022-849e-46fb-9043-6bc7ccbd5efa
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audioMixer: false
+    glowPulseDuration: false
+    padId: false
+    padPressDepthCm: false
+    padPressScale: false
+    visualizerController: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - padId: Kick
+      audioMixer: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      visualizerController: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      padPressScale: 0.850000
+      padPressDepthCm: 0.400000
+      glowPulseDuration: 0.250000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - '// @input string padId = "Kick"'
+    - // @input AssignableType_1 audioMixer
+    - // @input AssignableType_2 visualizerController
+    - // @input float padPressScale = 0.85
+    - // @input float padPressDepthCm = 0.4
+    - // @input float glowPulseDuration = 0.25

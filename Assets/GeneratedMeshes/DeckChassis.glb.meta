@@ -1,0 +1,169 @@
+- !<AssetImportMetadata/32d480a4-671b-4f44-8c7b-25dc2e184602>
+  ImportedAssetIds:
+    .hidden/Voxel_gray: !<reference> d7629c93-be51-4cbf-bdb0-5198d64e899e
+    1dbefba22ca3dfa3: !<reference> 17720668-94a3-4cbe-a0ce-59fc7fb0387f
+    26ba073d67b9d0dd: !<reference> d0b0469b-d4ea-42ed-980f-7492933aa91c
+    331355da76584e1a: !<reference> 1fb254f1-b068-4fd3-b6eb-f717a6675b4d
+    657c264db4d38ac9: !<reference> ec931957-3ae8-4724-9f33-71f299b18091
+    88ab437fd121cc69: !<reference> 2a0207af-7838-4169-aa5e-e3edbb6295a6
+    Materials/Voxel_gray: !<reference> 17462f41-2b44-418c-b168-792bdcf4c0e9
+    Materials/Voxel_gray|Voxel_gray|GraphPassInfo: !<reference> 0bcd3065-5c50-49d5-ba62-41efbaacf8b4
+    Materials/Voxel_neon_blue: !<reference> b34b7be2-d24d-4367-9910-41d4066f4bca
+    Materials/Voxel_neon_blue|Voxel_neon_blue|GraphPassInfo: !<reference> c0dbb7fb-d150-496e-b17a-41114a0a6200
+    Meshes/DeckChassis: !<reference> eaca5e5c-ebf8-4238-ab2b-81e1fb6e6f7a
+    Meshes/DeckChassis1: !<reference> fd65362d-a16f-4108-9245-68c48490f4ca
+    Scene: !<reference> ebce3840-08d2-4e00-b230-02c0ed6bad3b
+    c3f4a8f0606cd2dd: !<reference> 0f024ae8-a558-4571-b539-0d832368248f
+    e3d1a36f723bb2fe: !<reference> 1d63245b-83df-4c41-94b2-4c5451907b41
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> ebce3840-08d2-4e00-b230-02c0ed6bad3b
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 6cec1470-f3bd-4cdd-8810-ef407e9d7e97
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/0f024ae8-a558-4571-4ac6-f27cdc97db70>
+  PrefabRemaps:
+    []
+  Name: Root_Assembly
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 1d63245b-83df-4c41-6b4d-b3abae6f84be
+  Components:
+    []
+- !<RenderMeshVisual/17720668-94a3-4cbe-5f31-a603804fc780>
+  PrefabRemaps:
+    []
+  Name: DeckChassis
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> b34b7be2-d24d-4367-9910-41d4066f4bca
+  Mesh: !<reference> fd65362d-a16f-4108-9245-68c48490f4ca
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/1d63245b-83df-4c41-6b4d-b3abae6f84be>
+  PrefabRemaps:
+    []
+  Name: DeckChassis
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 1fb254f1-b068-4fd3-4914-08e85998a4b2
+    - !<own> 17720668-94a3-4cbe-5f31-a603804fc780
+- !<RenderMeshVisual/1fb254f1-b068-4fd3-4914-08e85998a4b2>
+  PrefabRemaps:
+    []
+  Name: DeckChassis
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 17462f41-2b44-418c-b168-792bdcf4c0e9
+  Mesh: !<reference> eaca5e5c-ebf8-4238-ab2b-81e1fb6e6f7a
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/2a0207af-7838-4169-55a1-1c12449d6a59>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> ec931957-3ae8-4724-60cc-8e0d664e7f6e
+  Components:
+    []
+- !<ObjectPrefabAssetData/6cec1470-f3bd-4cdd-8810-ef407e9d7e97>
+  Prototype: !<ObjectOwner/94af0a2f-aa00-4986-baa2-54203b96ec07>
+    PackagePath: ""
+    objects:
+      - !<own> d0b0469b-d4ea-42ed-67f0-8b6d6cc556e3
+- !<SceneObject/d0b0469b-d4ea-42ed-67f0-8b6d6cc556e3>
+  PrefabRemaps:
+    []
+  Name: DeckChassis
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 2a0207af-7838-4169-55a1-1c12449d6a59
+  Components:
+    []
+- !<SceneObject/ec931957-3ae8-4724-60cc-8e0d664e7f6e>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 0f024ae8-a558-4571-4ac6-f27cdc97db70
+  Components:
+    []

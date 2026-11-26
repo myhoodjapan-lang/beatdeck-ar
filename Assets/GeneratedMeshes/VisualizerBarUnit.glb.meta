@@ -1,0 +1,169 @@
+- !<AssetImportMetadata/c0752034-b15f-42e2-a5ef-16a18a7d8c12>
+  ImportedAssetIds:
+    .hidden/Voxel_light_blue: !<reference> 038f8e89-4ab1-4701-b11f-e1b06854d777
+    26ba073d67b9d0dd: !<reference> 1e6f64b0-0117-4684-bd6f-3c6b2753290b
+    33a13371b15f0926: !<reference> e8020867-34ce-43eb-9597-8de6c32c0a2d
+    657c264db4d38ac9: !<reference> e0ab6dc8-e03b-4853-ad07-3d67f8a4682b
+    6df9706ef2501e72: !<reference> 59e2b919-5e3d-4dbd-adcd-b6aa5e682bb8
+    7373df36d5c5b4b2: !<reference> 8fee5dbf-8c40-4b0c-bb0e-76bb502b1069
+    88ab437fd121cc69: !<reference> 9af3b2b3-9da3-47d6-b4bc-8648c5427406
+    Materials/Voxel_light_blue: !<reference> 0b488198-aecc-4e93-b969-07b0d9e9dd66
+    Materials/Voxel_light_blue|Voxel_light_blue|GraphPassInfo: !<reference> 610743ee-e63e-44e9-8989-26ced940b294
+    Materials/Voxel_neon_blue: !<reference> 28b052b4-95bf-4f48-9654-b18a0618745c
+    Materials/Voxel_neon_blue|Voxel_neon_blue|GraphPassInfo: !<reference> 8188f48e-a18d-407d-b0a4-c3c896c58470
+    Meshes/VisualizerBarUnit: !<reference> 1fa19906-c195-4370-87af-fb210a77da41
+    Meshes/VisualizerBarUnit1: !<reference> e48e3e30-9611-4f13-82b8-0fb1135896c2
+    Scene: !<reference> a60bc103-546c-4eed-89d6-4379ec34451d
+    c3f4a8f0606cd2dd: !<reference> a14dbac7-4255-4e33-9d98-8044c8a363b8
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> a60bc103-546c-4eed-89d6-4379ec34451d
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> 90ec6719-6f2a-43ee-8fd9-2ac6f3ffa704
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/1e6f64b0-0117-4684-4290-c394d8acd6f4>
+  PrefabRemaps:
+    []
+  Name: VisualizerBarUnit
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 9af3b2b3-9da3-47d6-4b43-79b73abd8bf9
+  Components:
+    []
+- !<RenderMeshVisual/59e2b919-5e3d-4dbd-5232-4955a197d447>
+  PrefabRemaps:
+    []
+  Name: VisualizerBarUnit
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 0b488198-aecc-4e93-b969-07b0d9e9dd66
+  Mesh: !<reference> 1fa19906-c195-4370-87af-fb210a77da41
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/8fee5dbf-8c40-4b0c-44f1-8944afd4ef96>
+  PrefabRemaps:
+    []
+  Name: VisualizerBarUnit
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 59e2b919-5e3d-4dbd-5232-4955a197d447
+    - !<own> e8020867-34ce-43eb-6a68-72193cd3f5d2
+- !<ObjectPrefabAssetData/90ec6719-6f2a-43ee-8fd9-2ac6f3ffa704>
+  Prototype: !<ObjectOwner/2a0b1793-c980-466a-8319-5408a71a94c3>
+    PackagePath: ""
+    objects:
+      - !<own> 1e6f64b0-0117-4684-4290-c394d8acd6f4
+- !<SceneObject/9af3b2b3-9da3-47d6-4b43-79b73abd8bf9>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> e0ab6dc8-e03b-4853-52f8-c298075b97d4
+  Components:
+    []
+- !<SceneObject/a14dbac7-4255-4e33-6267-7fbb375c9c47>
+  PrefabRemaps:
+    []
+  Name: Root_Assembly
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 8fee5dbf-8c40-4b0c-44f1-8944afd4ef96
+  Components:
+    []
+- !<SceneObject/e0ab6dc8-e03b-4853-52f8-c298075b97d4>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> a14dbac7-4255-4e33-6267-7fbb375c9c47
+  Components:
+    []
+- !<RenderMeshVisual/e8020867-34ce-43eb-6a68-72193cd3f5d2>
+  PrefabRemaps:
+    []
+  Name: VisualizerBarUnit
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 28b052b4-95bf-4f48-9654-b18a0618745c
+  Mesh: !<reference> e48e3e30-9611-4f13-82b8-0fb1135896c2
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}

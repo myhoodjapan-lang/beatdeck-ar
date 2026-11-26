@@ -1,0 +1,169 @@
+- !<AssetImportMetadata/3a2f9a10-788e-4f00-b3f3-31645c378ec6>
+  ImportedAssetIds:
+    .hidden/Voxel_neon_blue: !<reference> d6845c2c-e97b-4f67-8211-e9722854c9a9
+    26ba073d67b9d0dd: !<reference> fa223477-5b8f-4877-b1ac-1f304778dfa5
+    5db5c984cf32789e: !<reference> 5aee8cf2-83a9-4408-8691-c3c6a9b20687
+    657c264db4d38ac9: !<reference> 452629fc-06ea-426a-a19a-941e1fef86bf
+    749d5940bc4cc076: !<reference> 85476daa-eae3-4711-b665-723f396d4c7c
+    88ab437fd121cc69: !<reference> 872445b5-e539-4d81-afc7-600fadb9b0a1
+    Materials/Voxel_neon_blue: !<reference> a66ebade-fd2b-4077-8714-1a6405696faa
+    Materials/Voxel_neon_blue|Voxel_neon_blue|GraphPassInfo: !<reference> c81eb7de-bcec-4d80-aab5-e3d4b08b7896
+    Materials/Voxel_yellow: !<reference> 907b2948-57e5-430a-b3b6-de329e285997
+    Materials/Voxel_yellow|Voxel_yellow|GraphPassInfo: !<reference> f79f3237-ef17-4e7a-933f-2d59e68da9d7
+    Meshes/HiHatPad: !<reference> 70b7c458-143a-46b5-a758-f9e703721739
+    Meshes/HiHatPad1: !<reference> 8502acc4-6f78-4c5d-90c8-8cde579f7fcf
+    Scene: !<reference> a210f34f-8ee5-47b5-bef2-b7886e13bde3
+    becf65df5ff214d1: !<reference> def63e82-8c4e-44b8-95f8-cecca18d1bc2
+    c3f4a8f0606cd2dd: !<reference> d91bb8ad-d360-4c16-a69f-930492063a43
+  ImporterName: GltfImporter
+  PrimaryAsset: !<reference> a210f34f-8ee5-47b5-bef2-b7886e13bde3
+  PackageType: LegacyPackage
+  LegacyPackagePolicy: CanBeUnpackedTransparent
+  ExtraData:
+    {}
+  AssetDataMap:
+    Scene: !<own> f4cac03c-0cc1-48bb-89b9-99f82f9620a3
+  DependentFiles:
+    []
+  ImporterSettings: !<GltfImporterSettings>
+    UseLegacyImporter: false
+    WithMaterials: true
+    NamingConvention: ByCategorySanitizeV2
+    PersistentIdGenerationAlgorithm: DescriptorBasedV2
+    AnimationCurveOptimization: true
+    CustomAnimationSamplingRate: 30.000000
+    ImportVertexColor: true
+    ImportTangents: true
+    ImportMorphTargetAnimation: true
+    ConvertMetersToCentimeters: true
+    RegenerateTangents: false
+    OptimizeMesh: true
+  CompressionSettings: !<ComplexCompressionSettings>
+    Presets:
+      None Compression: !<FileCompressionSettings>
+        {}
+    ExtensionMappings:
+      mesh: None Compression
+    Overrides:
+      {}
+- !<SceneObject/452629fc-06ea-426a-5e65-6be1e0107940>
+  PrefabRemaps:
+    []
+  Name: Scene
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> d91bb8ad-d360-4c16-5960-6cfb6df9c5bc
+  Components:
+    []
+- !<RenderMeshVisual/5aee8cf2-83a9-4408-796e-3c39564df978>
+  PrefabRemaps:
+    []
+  Name: HiHatPad
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> a66ebade-fd2b-4077-8714-1a6405696faa
+  Mesh: !<reference> 8502acc4-6f78-4c5d-90c8-8cde579f7fcf
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<RenderMeshVisual/85476daa-eae3-4711-499a-8dc0c692b383>
+  PrefabRemaps:
+    []
+  Name: HiHatPad
+  Enabled: true
+  RenderOrder: 0
+  StretchMode: Stretch
+  VerticalAlignment: Center
+  HorizontalAlignment: Center
+  MeshShadowMode: None
+  ShadowColor: {x: 1.000000, y: 1.000000, z: 1.000000, w: 1.000000}
+  ShadowDensity: 1.000000
+  Materials:
+    - !<reference> 907b2948-57e5-430a-b3b6-de329e285997
+  Mesh: !<reference> 70b7c458-143a-46b5-a758-f9e703721739
+  Skin: !<reference> 00000000-0000-0000-0000-000000000000
+  BlendShapesEnabled: true
+  BlendNormals: false
+  BlendShapes:
+    {}
+- !<SceneObject/872445b5-e539-4d81-5038-9ff052464f5e>
+  PrefabRemaps:
+    []
+  Name: Scenes
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 452629fc-06ea-426a-5e65-6be1e0107940
+  Components:
+    []
+- !<SceneObject/d91bb8ad-d360-4c16-5960-6cfb6df9c5bc>
+  PrefabRemaps:
+    []
+  Name: Root_Assembly
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> def63e82-8c4e-44b8-6a07-31335e72e43d
+  Components:
+    []
+- !<SceneObject/def63e82-8c4e-44b8-6a07-31335e72e43d>
+  PrefabRemaps:
+    []
+  Name: HiHatPad
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 1.000000, y: 1.000000, z: 1.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    []
+  Components:
+    - !<own> 85476daa-eae3-4711-499a-8dc0c692b383
+    - !<own> 5aee8cf2-83a9-4408-796e-3c39564df978
+- !<ObjectPrefabAssetData/f4cac03c-0cc1-48bb-89b9-99f82f9620a3>
+  Prototype: !<ObjectOwner/75a4042b-3179-4c6e-b3d7-7cad983bcb45>
+    PackagePath: ""
+    objects:
+      - !<own> fa223477-5b8f-4877-4e53-e0cfb887205a
+- !<SceneObject/fa223477-5b8f-4877-4e53-e0cfb887205a>
+  PrefabRemaps:
+    []
+  Name: HiHatPad
+  Enabled: true
+  Layers: 1
+  LocalTransform: !<TransformEntity>
+    Position: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Rotation: {x: 0.000000, y: 0.000000, z: 0.000000}
+    Scale: {x: 100.000000, y: 100.000000, z: 100.000000}
+    HasSegmentScaleCompensation: false
+  Children:
+    - !<own> 872445b5-e539-4d81-5038-9ff052464f5e
+  Components:
+    []

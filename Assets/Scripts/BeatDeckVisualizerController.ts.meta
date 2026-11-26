@@ -1,0 +1,60 @@
+- !<AssetImportMetadata/4cc48bd8-d396-4ccf-85d1-d4d0c710cc4b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 043d7cad-7b4c-4638-911c-0284923c3e06
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 043d7cad-7b4c-4638-911c-0284923c3e06
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 6a891408-eb68-4ecd-8f61-6728c28359cb
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/6a891408-eb68-4ecd-8f61-6728c28359cb>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: e774fd9f-6d87-48b7-aa79-57040093de32
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    activePulseAmplitude: false
+    barGlowColor: false
+    bars: false
+    idlePulseAmplitude: false
+    pulseDecayRate: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - bars: !<reference.SceneObject[]>
+        []
+      idlePulseAmplitude: 0.080000
+      activePulseAmplitude: !<float> 1.000000
+      pulseDecayRate: !<float> 6.000000
+      barGlowColor: !<Vec4> {x: 0.000000, y: 0.600000, z: 1.000000, w: 1.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - "// @input SceneObject[] bars"
+    - // @input float idlePulseAmplitude = 0.08
+    - // @input float activePulseAmplitude = 1
+    - // @input float pulseDecayRate = 6
+    - '// @input vec4 barGlowColor = "{0,0.6,1,1}" {"widget":"color"}'
